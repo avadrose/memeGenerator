@@ -1,0 +1,84 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1rem;
+    text-align: center;
+    margin: 20px;
+}
+
+form {
+    width: 350px;
+    background: rgb(240, 238, 238);
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 0.6rem;
+}
+
+input {
+    display: block;
+    margin: 3px auto;
+    padding: 4px;
+    width: 320px;
+    font-size: 0.5rem;
+}
+
+button {
+    background-color: rgb(180, 245, 245);
+    padding: 5px 15px;
+    border: rgb(3, 82, 82);
+    cursor: pointer;
+    font-size: 0.6rem;
+}
+
+button:hover {
+    background-color: rgb(93, 242, 242);
+    font-weight: bold;
+}
+
+.meme {
+    position: relative;
+    display: inline-block;
+    margin: 15px;
+}
+
+.meme img {
+    display: block;
+    max-width: 200px;
+    height: auto;
+}
+
+.meme-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+}
+
+.top {
+    top: 5px;
+}
+
+.bottom {
+    bottom: 5px;
+}
+
+.remove-btn {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    background-color: rgb(169, 169, 169);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: rgb(255, 120, 120);
+    font-weight: bold;
+}

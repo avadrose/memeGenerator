@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator</title>
+    <link rel="stylesheet" href="memeGen.css">
+</head>
+<body>
+    <h1>What The Meme?</h1>
+    <p>Start creating memes by filling out the form below!</p>
+
+    <form id="meme-form">
+        <label for="memeImage">Meme Image:</label>
+        <input type="url" id="imageUrl" name="imageUrl" placeholder="What's the URL for your meme image?"><br>
+        <label for="topCaption">Top Caption:</label>
+        <input type="text" id="topCaption" name="topCaption" placeholder="(Optional) What caption do you want on top?"><br>
+        <label for="bottomCaption">Bottom Caption:</label>
+        <input type="text" id="bottomCaption" name="bottomCaption" placeholder="(Optional) What caption do you want at the bottom?"><br>
+        <button type="submit">Create Meme</button>
+    </form>
+
+    <div id="meme-container"></div>
+
+    <script src="memeGen.js"></script>
+</body>
+</html>
